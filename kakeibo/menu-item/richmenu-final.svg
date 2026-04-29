@@ -1,0 +1,286 @@
+<svg width="2500" height="1686" viewBox="0 0 2500 1686" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1f14"/>
+      <stop offset="100%" stop-color="#1a2f1e"/>
+    </linearGradient>
+    <linearGradient id="btn-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3d24"/>
+      <stop offset="100%" stop-color="#163019"/>
+    </linearGradient>
+    <linearGradient id="btn-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#183320"/>
+      <stop offset="100%" stop-color="#102616"/>
+    </linearGradient>
+    <linearGradient id="btn-c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#122a18"/>
+      <stop offset="100%" stop-color="#0c1f11"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06C755"/>
+      <stop offset="100%" stop-color="#04a244"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="2500" height="1686" fill="url(#bg)"/>
+
+  <!-- グリッド線 -->
+  <line x1="1250" y1="0" x2="1250" y2="1686" stroke="#06C755" stroke-width="2" opacity="0.12"/>
+  <line x1="0" y1="562" x2="2500" y2="562" stroke="#06C755" stroke-width="2" opacity="0.12"/>
+  <line x1="0" y1="1124" x2="2500" y2="1124" stroke="#06C755" stroke-width="2" opacity="0.12"/>
+
+  <!-- ============================
+       ボタン1: 支出登録（左上）
+       財布 + 出ていく矢印
+       ============================ -->
+  <rect x="24" y="24" width="1202" height="514" rx="32" fill="url(#btn-a)"/>
+  <rect x="24" y="24" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.3"/>
+  <rect x="24" y="24" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- 財布 -->
+  <rect x="440" y="95" width="360" height="265" rx="34" fill="none" stroke="#06C755" stroke-width="13" opacity="0.72"/>
+  <rect x="440" y="95" width="360" height="76" rx="34" fill="#06C755" opacity="0.18"/>
+  <rect x="440" y="148" width="360" height="23" fill="#06C755" opacity="0.13"/>
+  <!-- コイン入れ -->
+  <circle cx="730" cy="228" r="64" fill="none" stroke="#06C755" stroke-width="10" opacity="0.58"/>
+  <circle cx="730" cy="228" r="38" fill="#06C755" opacity="0.22"/>
+  <!-- ¥ -->
+  <line x1="718" y1="208" x2="742" y2="208" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <line x1="718" y1="220" x2="742" y2="220" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <line x1="730" y1="200" x2="730" y2="256" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <!-- カード -->
+  <rect x="460" y="178" width="148" height="96" rx="12" fill="#06C755" opacity="0.16"/>
+  <rect x="460" y="178" width="148" height="24" rx="12" fill="#06C755" opacity="0.2"/>
+
+  <!-- 出ていく矢印 -->
+  <line x1="820" y1="228" x2="980" y2="228" stroke="#06C755" stroke-width="15" stroke-linecap="round" opacity="0.82"/>
+  <polyline points="920,168 988,228 920,288" fill="none" stroke="#06C755" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+
+  <!-- ラベル -->
+  <rect x="502" y="446" width="196" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="600" y="484" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">支出</text>
+
+  <!-- ============================
+       ボタン2: 収入登録（右上）
+       矢印 + 財布
+       ============================ -->
+  <rect x="1274" y="24" width="1202" height="514" rx="32" fill="url(#btn-a)"/>
+  <rect x="1274" y="24" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.3"/>
+  <rect x="1274" y="24" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- 紙幣 -->
+  <rect x="1340" y="155" width="180" height="110" rx="14" fill="#06C755" opacity="0.16"/>
+  <rect x="1340" y="155" width="180" height="110" rx="14" fill="none" stroke="#06C755" stroke-width="7" opacity="0.38"/>
+  <line x1="1362" y1="178" x2="1498" y2="178" stroke="#06C755" stroke-width="7" opacity="0.3"/>
+  <line x1="1362" y1="200" x2="1440" y2="200" stroke="#06C755" stroke-width="6" opacity="0.22"/>
+  <text x="1430" y="246" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.7">¥</text>
+
+  <!-- 入ってくる矢印 -->
+  <line x1="1540" y1="228" x2="1700" y2="228" stroke="#06C755" stroke-width="15" stroke-linecap="round" opacity="0.82"/>
+  <polyline points="1640,168 1708,228 1640,288" fill="none" stroke="#06C755" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+
+  <!-- 財布 -->
+  <rect x="1710" y="95" width="360" height="265" rx="34" fill="none" stroke="#06C755" stroke-width="13" opacity="0.72"/>
+  <rect x="1710" y="95" width="360" height="76" rx="34" fill="#06C755" opacity="0.18"/>
+  <rect x="1710" y="148" width="360" height="23" fill="#06C755" opacity="0.13"/>
+  <circle cx="2000" cy="228" r="64" fill="none" stroke="#06C755" stroke-width="10" opacity="0.58"/>
+  <circle cx="2000" cy="228" r="38" fill="#06C755" opacity="0.22"/>
+  <line x1="1988" y1="208" x2="2012" y2="208" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <line x1="1988" y1="220" x2="2012" y2="220" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <line x1="2000" y1="200" x2="2000" y2="256" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+
+  <rect x="1772" y="446" width="196" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="1870" y="484" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">収入</text>
+
+  <!-- ============================
+       ボタン3: レシート（左中）
+       カメラ + レシート用紙
+       ============================ -->
+  <rect x="24" y="586" width="1202" height="514" rx="32" fill="url(#btn-b)"/>
+  <rect x="24" y="586" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.25"/>
+  <rect x="24" y="586" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- カメラ本体 -->
+  <rect x="310" y="680" width="360" height="280" rx="34" fill="none" stroke="#06C755" stroke-width="13" opacity="0.7"/>
+  <!-- ファインダー -->
+  <rect x="322" y="648" width="84" height="36" rx="13" fill="none" stroke="#06C755" stroke-width="7" opacity="0.52"/>
+  <!-- レンズ外輪 -->
+  <circle cx="490" cy="820" r="96" fill="none" stroke="#06C755" stroke-width="12" opacity="0.62"/>
+  <!-- レンズ中輪 -->
+  <circle cx="490" cy="820" r="66" fill="#06C755" opacity="0.12"/>
+  <!-- レンズ内輪 -->
+  <circle cx="490" cy="820" r="38" fill="#06C755" opacity="0.25"/>
+  <!-- レンズ中心 -->
+  <circle cx="490" cy="820" r="16" fill="#06C755" opacity="0.55"/>
+  <!-- フラッシュ -->
+  <circle cx="634" cy="698" r="17" fill="#06C755" opacity="0.48"/>
+  <!-- シャッター -->
+  <circle cx="640" cy="780" r="22" fill="none" stroke="#06C755" stroke-width="6" opacity="0.42"/>
+
+  <!-- レシート用紙 -->
+  <rect x="720" y="660" width="168" height="280" rx="12" fill="none" stroke="#06C755" stroke-width="7" opacity="0.52"/>
+  <!-- ジグザグ -->
+  <path d="M720 914 L734 934 L748 914 L762 934 L776 914 L790 934 L804 914 L818 934 L832 914 L846 934 L860 914 L874 934 L888 914" fill="none" stroke="#06C755" stroke-width="6" opacity="0.52"/>
+  <!-- 明細ライン -->
+  <rect x="734" y="688" width="104" height="10" rx="5" fill="#06C755" opacity="0.42"/>
+  <rect x="734" y="714" width="78" height="9" rx="4" fill="#06C755" opacity="0.28"/>
+  <rect x="734" y="738" width="90" height="9" rx="4" fill="#06C755" opacity="0.28"/>
+  <rect x="734" y="762" width="65" height="9" rx="4" fill="#06C755" opacity="0.25"/>
+  <rect x="734" y="792" width="104" height="11" rx="5" fill="#06C755" opacity="0.45"/>
+  <rect x="734" y="820" width="78" height="9" rx="4" fill="#06C755" opacity="0.25"/>
+  <rect x="734" y="846" width="90" height="9" rx="4" fill="#06C755" opacity="0.25"/>
+  <rect x="734" y="870" width="104" height="11" rx="5" fill="#06C755" opacity="0.38"/>
+
+  <!-- AI稲妻 -->
+  <polygon points="940,748 908,838 942,838 910,948" fill="#06C755" opacity="0.48"/>
+
+  <rect x="484" y="1002" width="232" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="600" y="1040" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">レシート</text>
+
+  <!-- ============================
+       ボタン4: 今月集計（右中）
+       棒グラフ
+       ============================ -->
+  <rect x="1274" y="586" width="1202" height="514" rx="32" fill="url(#btn-b)"/>
+  <rect x="1274" y="586" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.25"/>
+  <rect x="1274" y="586" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- グラフ軸 -->
+  <line x1="1390" y1="978" x2="1960" y2="978" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.38"/>
+  <line x1="1390" y1="978" x2="1390" y2="636" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.38"/>
+
+  <!-- バー5本（高さ変化で動き） -->
+  <rect x="1412" y="848" width="76" height="130" rx="10" fill="#06C755" opacity="0.28"/>
+  <rect x="1510" y="748" width="76" height="230" rx="10" fill="#06C755" opacity="0.42"/>
+  <rect x="1608" y="798" width="76" height="180" rx="10" fill="#06C755" opacity="0.35"/>
+  <rect x="1706" y="668" width="76" height="310" rx="10" fill="#06C755" opacity="0.68"/>
+  <rect x="1804" y="738" width="76" height="240" rx="10" fill="#06C755" opacity="0.48"/>
+
+  <!-- 最高値の水平ライン -->
+  <line x1="1706" y1="648" x2="1960" y2="648" stroke="#06C755" stroke-width="5" stroke-dasharray="14,10" opacity="0.35"/>
+  <circle cx="1744" cy="666" r="10" fill="#06C755" opacity="0.62"/>
+
+  <!-- 今月バッジ -->
+  <rect x="1590" y="614" width="220" height="58" rx="20" fill="#06C755" opacity="0.14"/>
+  <rect x="1590" y="614" width="220" height="58" rx="20" fill="none" stroke="#06C755" stroke-width="2" opacity="0.38"/>
+  <text x="1700" y="652" text-anchor="middle" font-family="Arial" font-size="40" font-weight="bold" fill="#06C755" opacity="0.85">今月</text>
+
+  <rect x="1644" y="1002" width="112" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="1700" y="1040" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">集計</text>
+
+  <!-- ============================
+       ボタン5: Notionで確認（左下）
+       Notionページ + 外部リンク矢印
+       ============================ -->
+  <rect x="24" y="1148" width="1202" height="514" rx="32" fill="url(#btn-c)"/>
+  <rect x="24" y="1148" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.2"/>
+  <rect x="24" y="1148" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- Notionページ（ドキュメント風） -->
+  <rect x="330" y="1210" width="320" height="400" rx="22" fill="none" stroke="#06C755" stroke-width="12" opacity="0.62"/>
+  <!-- 折り角 -->
+  <path d="M570 1210 L650 1290 L570 1290 Z" fill="#06C755" opacity="0.22"/>
+  <line x1="570" y1="1210" x2="650" y2="1290" stroke="#06C755" stroke-width="8" opacity="0.38"/>
+  <!-- ページ内テキスト行 -->
+  <rect x="354" y="1250" width="180" height="14" rx="7" fill="#06C755" opacity="0.48"/>
+  <rect x="354" y="1284" width="220" height="11" rx="5" fill="#06C755" opacity="0.3"/>
+  <rect x="354" y="1314" width="190" height="11" rx="5" fill="#06C755" opacity="0.3"/>
+  <rect x="354" y="1344" width="160" height="11" rx="5" fill="#06C755" opacity="0.28"/>
+  <!-- 区切り線 -->
+  <line x1="354" y1="1374" x2="570" y2="1374" stroke="#06C755" stroke-width="5" opacity="0.25"/>
+  <!-- 数値行 -->
+  <rect x="354" y="1396" width="130" height="11" rx="5" fill="#06C755" opacity="0.28"/>
+  <rect x="500" y="1396" width="70" height="11" rx="5" fill="#06C755" opacity="0.42"/>
+  <rect x="354" y="1424" width="130" height="11" rx="5" fill="#06C755" opacity="0.25"/>
+  <rect x="500" y="1424" width="70" height="11" rx="5" fill="#06C755" opacity="0.38"/>
+  <rect x="354" y="1452" width="130" height="11" rx="5" fill="#06C755" opacity="0.22"/>
+  <rect x="500" y="1452" width="70" height="11" rx="5" fill="#06C755" opacity="0.32"/>
+  <!-- 合計行 -->
+  <rect x="354" y="1488" width="220" height="14" rx="7" fill="#06C755" opacity="0.45"/>
+  <!-- データベース風ヘッダー -->
+  <rect x="354" y="1530" width="100" height="52" rx="10" fill="#06C755" opacity="0.22"/>
+  <rect x="466" y="1530" width="100" height="52" rx="10" fill="#06C755" opacity="0.18"/>
+
+  <!-- 外部リンク矢印（右上角に） -->
+  <rect x="740" y="1220" width="130" height="130" rx="20" fill="#06C755" opacity="0.14"/>
+  <rect x="740" y="1220" width="130" height="130" rx="20" fill="none" stroke="#06C755" stroke-width="5" opacity="0.35"/>
+  <!-- 矢印↗ -->
+  <line x1="768" y1="1322" x2="842" y2="1248" stroke="#06C755" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <polyline points="800,1248 842,1248 842,1290" fill="none" stroke="#06C755" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+
+  <!-- Notionアイコン（N） -->
+  <text x="600" y="1490" text-anchor="middle" font-family="Arial" font-size="200" font-weight="bold" fill="#06C755" opacity="0.08">N</text>
+
+  <rect x="470" y="1590" width="260" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="600" y="1628" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">Notion</text>
+
+  <!-- ============================
+       ボタン6: 先月レポート（右下）
+       カレンダー + 折れ線グラフ
+       ============================ -->
+  <rect x="1274" y="1148" width="1202" height="514" rx="32" fill="url(#btn-c)"/>
+  <rect x="1274" y="1148" width="1202" height="514" rx="32" fill="none" stroke="#06C755" stroke-width="2" opacity="0.2"/>
+  <rect x="1274" y="1148" width="1202" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- カレンダー -->
+  <rect x="1360" y="1196" width="340" height="320" rx="24" fill="none" stroke="#06C755" stroke-width="12" opacity="0.58"/>
+  <rect x="1360" y="1196" width="340" height="72" rx="24" fill="#06C755" opacity="0.2"/>
+  <rect x="1360" y="1248" width="340" height="20" fill="#06C755" opacity="0.1"/>
+  <!-- リング -->
+  <rect x="1406" y="1180" width="20" height="34" rx="10" fill="#06C755" opacity="0.52"/>
+  <rect x="1582" y="1180" width="20" height="34" rx="10" fill="#06C755" opacity="0.52"/>
+  <!-- LAST表示 -->
+  <text x="1530" y="1244" text-anchor="middle" font-family="Arial" font-size="38" font-weight="bold" fill="#06C755" opacity="0.78">LAST</text>
+
+  <!-- 日付グリッド（3行×7列） -->
+  <!-- 行1 -->
+  <rect x="1372" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1414" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1456" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1498" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1540" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1582" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1624" y="1282" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <!-- 行2 -->
+  <rect x="1372" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1414" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1456" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1498" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.28"/>
+  <rect x="1540" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1582" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1624" y="1320" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <!-- 行3 -->
+  <rect x="1372" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1414" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1456" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1498" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1540" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1582" y="1358" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <!-- 行4 -->
+  <rect x="1372" y="1396" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1414" y="1396" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1456" y="1396" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1498" y="1396" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="1540" y="1396" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+
+  <!-- 折れ線グラフ -->
+  <polyline points="1772,1510 1812,1448 1860,1472 1908,1396 1966,1412 2016,1348 2066,1368 2108,1308"
+    fill="none" stroke="#06C755" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+  <!-- グラフ点 -->
+  <circle cx="1772" cy="1510" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="1812" cy="1448" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="1860" cy="1472" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="1908" cy="1396" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="1966" cy="1412" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="2016" cy="1348" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="2066" cy="1368" r="13" fill="#06C755" opacity="0.68"/>
+  <circle cx="2108" cy="1308" r="16" fill="#06C755" opacity="0.9"/>
+  <!-- 軸 -->
+  <line x1="1762" y1="1560" x2="2118" y2="1560" stroke="#06C755" stroke-width="6" stroke-linecap="round" opacity="0.28"/>
+  <line x1="1762" y1="1290" x2="1762" y2="1560" stroke="#06C755" stroke-width="6" stroke-linecap="round" opacity="0.28"/>
+
+  <rect x="1772" y="1590" width="196" height="58" rx="29" fill="#06C755" opacity="0.16"/>
+  <text x="1870" y="1628" text-anchor="middle" font-family="Arial" font-size="40" fill="#06C755" opacity="0.82">先月</text>
+
+</svg>

@@ -1,0 +1,42 @@
+<svg width="833" height="843" viewBox="0 0 833 843" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#183320"/>
+      <stop offset="100%" stop-color="#102616"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06C755"/>
+      <stop offset="100%" stop-color="#04a244"/>
+    </linearGradient>
+  </defs>
+  <rect width="833" height="843" fill="url(#bg)"/>
+  <rect width="833" height="6" fill="url(#accent)"/>
+
+  <!-- グラフ軸 -->
+  <line x1="160" y1="470" x2="680" y2="470" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.38"/>
+  <line x1="160" y1="470" x2="160" y2="130" stroke="#06C755" stroke-width="8" stroke-linecap="round" opacity="0.38"/>
+
+  <!-- バー5本 -->
+  <rect x="182" y="340" width="72" height="130" rx="10" fill="#06C755" opacity="0.28"/>
+  <rect x="282" y="240" width="72" height="230" rx="10" fill="#06C755" opacity="0.42"/>
+  <rect x="382" y="288" width="72" height="182" rx="10" fill="#06C755" opacity="0.35"/>
+  <rect x="482" y="158" width="72" height="312" rx="10" fill="#06C755" opacity="0.7"/>
+  <rect x="582" y="228" width="72" height="242" rx="10" fill="#06C755" opacity="0.48"/>
+
+  <!-- 最高値ライン -->
+  <line x1="482" y1="138" x2="680" y2="138" stroke="#06C755" stroke-width="5" stroke-dasharray="14,10" opacity="0.35"/>
+  <circle cx="518" cy="156" r="10" fill="#06C755" opacity="0.65"/>
+
+  <!-- 今月バッジ -->
+  <rect x="300" y="108" width="200" height="56" rx="20" fill="#06C755" opacity="0.14"/>
+  <rect x="300" y="108" width="200" height="56" rx="20" fill="none" stroke="#06C755" stroke-width="2" opacity="0.38"/>
+  <text x="400" y="146" text-anchor="middle" font-family="Arial" font-size="40" font-weight="bold" fill="#06C755" opacity="0.85">今月</text>
+
+  <!-- ラベル -->
+  <text x="416" y="590" text-anchor="middle" font-family="Arial" font-size="96" font-weight="bold" fill="white" opacity="0.92">今月集計</text>
+  <rect x="246" y="618" width="340" height="5" rx="2" fill="#06C755" opacity="0.45"/>
+
+  <rect x="186" y="660" width="460" height="60" rx="30" fill="#06C755" opacity="0.14"/>
+  <rect x="186" y="660" width="460" height="60" rx="30" fill="none" stroke="#06C755" stroke-width="2" opacity="0.35"/>
+  <text x="416" y="699" text-anchor="middle" font-family="Arial" font-size="42" fill="#06C755" opacity="0.8">カテゴリ別の支出確認</text>
+</svg>

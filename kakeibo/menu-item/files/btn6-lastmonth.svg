@@ -1,0 +1,76 @@
+<svg width="833" height="843" viewBox="0 0 833 843" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#122a18"/>
+      <stop offset="100%" stop-color="#0c1f11"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06C755"/>
+      <stop offset="100%" stop-color="#04a244"/>
+    </linearGradient>
+  </defs>
+  <rect width="833" height="843" fill="url(#bg)"/>
+  <rect width="833" height="6" fill="url(#accent)"/>
+
+  <!-- カレンダー -->
+  <rect x="150" y="130" width="340" height="320" rx="24" fill="none" stroke="#06C755" stroke-width="12" opacity="0.6"/>
+  <rect x="150" y="130" width="340" height="72" rx="24" fill="#06C755" opacity="0.2"/>
+  <rect x="150" y="182" width="340" height="20" fill="#06C755" opacity="0.1"/>
+  <!-- リング -->
+  <rect x="196" y="114" width="20" height="34" rx="10" fill="#06C755" opacity="0.52"/>
+  <rect x="372" y="114" width="20" height="34" rx="10" fill="#06C755" opacity="0.52"/>
+  <!-- LAST -->
+  <text x="320" y="180" text-anchor="middle" font-family="Arial" font-size="40" font-weight="bold" fill="#06C755" opacity="0.8">LAST</text>
+
+  <!-- 日付グリッド（4行×7列） -->
+  <rect x="164" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="204" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="244" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="284" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="324" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="364" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="404" y="218" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+
+  <rect x="164" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="204" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="244" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="284" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.3"/>
+  <rect x="324" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="364" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="404" y="256" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+
+  <rect x="164" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="204" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="244" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="284" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="324" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="364" y="294" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+
+  <rect x="164" y="332" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="204" y="332" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="244" y="332" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="284" y="332" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+  <rect x="324" y="332" width="30" height="26" rx="6" fill="#06C755" opacity="0.13"/>
+
+  <!-- 折れ線グラフ -->
+  <polyline points="530,460 568,398 614,424 660,350 714,366 762,304 808,322"
+    fill="none" stroke="#06C755" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <circle cx="530" cy="460" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="568" cy="398" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="614" cy="424" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="660" cy="350" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="714" cy="366" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="762" cy="304" r="12" fill="#06C755" opacity="0.68"/>
+  <circle cx="808" cy="322" r="14" fill="#06C755" opacity="0.9"/>
+  <!-- 軸 -->
+  <line x1="520" y1="490" x2="818" y2="490" stroke="#06C755" stroke-width="6" stroke-linecap="round" opacity="0.28"/>
+  <line x1="520" y1="284" x2="520" y2="490" stroke="#06C755" stroke-width="6" stroke-linecap="round" opacity="0.28"/>
+
+  <!-- ラベル -->
+  <text x="416" y="590" text-anchor="middle" font-family="Arial" font-size="84" font-weight="bold" fill="white" opacity="0.92">先月レポート</text>
+  <rect x="246" y="618" width="340" height="5" rx="2" fill="#06C755" opacity="0.45"/>
+
+  <rect x="246" y="660" width="340" height="60" rx="30" fill="#06C755" opacity="0.14"/>
+  <rect x="246" y="660" width="340" height="60" rx="30" fill="none" stroke="#06C755" stroke-width="2" opacity="0.35"/>
+  <text x="416" y="699" text-anchor="middle" font-family="Arial" font-size="42" fill="#06C755" opacity="0.8">先月をふり返る</text>
+</svg>

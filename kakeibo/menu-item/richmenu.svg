@@ -1,0 +1,41 @@
+<svg width="2500" height="1686" viewBox="0 0 2500 1686" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="2500" height="1686" fill="#F8FBF8"/>
+
+  <!-- グリッド線（縦） -->
+  <line x1="1250" y1="0" x2="1250" y2="1686" stroke="#06C755" stroke-width="3" opacity="0.3"/>
+
+  <!-- グリッド線（横） -->
+  <line x1="0" y1="562" x2="2500" y2="562" stroke="#06C755" stroke-width="3" opacity="0.3"/>
+  <line x1="0" y1="1124" x2="2500" y2="1124" stroke="#06C755" stroke-width="3" opacity="0.3"/>
+
+  <!-- ボタン1: 支出登録（左上） -->
+  <rect x="40" y="40" width="1170" height="482" rx="24" fill="#06C755"/>
+  <text x="625" y="260" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">💰</text>
+  <text x="625" y="420" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">支出登録</text>
+
+  <!-- ボタン2: 収入登録（右上） -->
+  <rect x="1290" y="40" width="1170" height="482" rx="24" fill="#06C755"/>
+  <text x="1875" y="260" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">💴</text>
+  <text x="1875" y="420" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">収入登録</text>
+
+  <!-- ボタン3: レシート（左中） -->
+  <rect x="40" y="602" width="1170" height="482" rx="24" fill="#04a244"/>
+  <text x="625" y="820" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">📷</text>
+  <text x="625" y="980" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">レシート</text>
+
+  <!-- ボタン4: 今月集計（右中） -->
+  <rect x="1290" y="602" width="1170" height="482" rx="24" fill="#04a244"/>
+  <text x="1875" y="820" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">📊</text>
+  <text x="1875" y="980" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">今月集計</text>
+
+  <!-- ボタン5: 履歴（左下） -->
+  <rect x="40" y="1164" width="1170" height="482" rx="24" fill="#038a38"/>
+  <text x="625" y="1382" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">📋</text>
+  <text x="625" y="1542" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">履歴</text>
+
+  <!-- ボタン6: 先月レポート（右下） -->
+  <rect x="1290" y="1164" width="1170" height="482" rx="24" fill="#038a38"/>
+  <text x="1875" y="1382" text-anchor="middle" font-family="sans-serif" font-size="160" fill="white">📅</text>
+  <text x="1875" y="1542" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="bold" fill="white">先月レポート</text>
+</svg>

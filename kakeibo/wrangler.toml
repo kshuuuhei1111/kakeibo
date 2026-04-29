@@ -1,0 +1,20 @@
+name = "kakeibo"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[triggers]
+# 毎月1日 21:00 UTC = 日本時間 翌朝6:00
+crons = ["0 21 1 * *"]
+
+[vars]
+# 非シークレットな環境変数はここに記載（シークレットは wrangler secret put で設定）
+
+# ローカル開発用: .dev.vars ファイルに各シークレットを記載
+# .dev.vars は .gitignore に追加すること
+
+[[kv_namespaces]]
+binding = "SESSION_KV"
+id = "d89b7daa11534788803e4c1d96fc86a6"
+preview_id = "dfd6c5c365ff41199bb0625af038bcb4"

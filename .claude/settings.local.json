@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm --version)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(node -e \"const { execSync } = require\\(''''child_process''''\\); execSync\\(''''npm install'''', {stdio:''''inherit'''', cwd: process.cwd\\(\\)}\\)\")",
+      "Bash(yarn install:*)",
+      "Bash(yarn)",
+      "Bash(wrangler --version)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(node:*)",
+      "Bash(npx wrangler:*)",
+      "Bash(curl -s https://kakeibo.kakeibo-family.workers.dev/health)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST https://kakeibo.kakeibo-family.workers.dev/webhook -H \"Content-Type: application/json\" -H \"x-line-signature: dummy\" -d '{\"\"destination\"\":\"\"test\"\",\"\"events\"\":[]}')",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://kakeibo.kakeibo-family.workers.dev/webhook)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://kakeibo.kakeibo-family.workers.dev/webhook/)",
+      "Bash(npm list:*)",
+      "Bash(BASE=\"https://kakeibo.kakeibo-family.workers.dev\")",
+      "Bash(__NEW_LINE_4f654b9bfbf7cd0e__ echo:*)",
+      "Bash(curl -s \"$BASE/health\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"$BASE/webhook\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST \"$BASE/webhook\" -H \"Content-Type: application/json\" -H \"x-line-signature: invalid\" -d '{\"\"destination\"\":\"\"test\"\",\"\"events\"\":[]}')",
+      "Bash(__NEW_LINE_62ec57ba7c569d32__ echo:*)",
+      "Bash(curl -s -X POST \"$BASE/dev/notion-save\" -H \"Content-Type: application/json\" -d '{:*)",
+      "Bash(curl -s -X POST \"https://kakeibo.kakeibo-family.workers.dev/dev/notion-save\" -H \"Content-Type: application/json\" -d '{\"\"amount\"\":100,\"\"category\"\":\"\"食費\"\",\"\"store\"\":\"\"テスト\"\",\"\"memo\"\":\"\"確認\"\",\"\"date\"\":\"\"2026-03-28\"\",\"\"registeredBy\"\":\"\"test\"\",\"\"type\"\":\"\"expense\"\"}')",
+      "Bash(BASE=\"https://kakeibo.kakeibo-family.workers.dev\" __NEW_LINE_cfac95042ddf4b1e__ echo \"=== ヘルスチェック ===\" curl -s \"$BASE/health\" __NEW_LINE_cfac95042ddf4b1e__ echo -e \"\\\\n\\\\n=== GET /webhook ===\" curl -s -o /dev/null -w \"HTTP %{http_code}\" \"$BASE/webhook\" __NEW_LINE_cfac95042ddf4b1e__ echo -e \"\\\\n\\\\n=== 署名なし（401期待）===\" curl -s -o /dev/null -w \"HTTP %{http_code}\" -X POST \"$BASE/webhook\" -H \"x-line-signature: invalid\" -H \"Content-Type: application/json\" -d '{\"\"\"\"destination\"\"\"\":\"\"\"\"test\"\"\"\",\"\"\"\"events\"\"\"\":[]}' __NEW_LINE_cfac95042ddf4b1e__ echo -e \"\\\\n\\\\n=== パーサー: 金額のみ（categoryExplicit=false 期待）===\" curl -s -X POST \"$BASE/dev/parse\" -H \"Content-Type: application/json\" -d '{\"\"\"\"text\"\"\"\":\"\"\"\"1500\"\"\"\"}')",
+      "Bash(curl -s -X GET \"https://kakeibo.kakeibo-family.workers.dev/health\")"
+    ]
+  }
+}
