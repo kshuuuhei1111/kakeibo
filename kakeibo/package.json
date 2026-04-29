@@ -6,7 +6,9 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "type-check": "tsc --noEmit",
-    "setup-richmenu": "tsx scripts/setup-richmenu.ts"
+    "setup-richmenu": "tsx scripts/setup-richmenu.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "hono": "^4.0.0"
@@ -15,6 +17,7 @@
     "@cloudflare/workers-types": "^4.0.0",
     "tsx": "^4.21.0",
     "typescript": "^5.0.0",
+    "vitest": "^4.1.5",
     "wrangler": "^3.0.0"
   }
 }
